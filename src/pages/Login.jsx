@@ -8,14 +8,14 @@ export default function Login() {
   return (
     <div className="container page-transition" style={{ padding: '2rem', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
       <div style={{ marginBottom: '3rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Bem-vindo 👋</h1>
+        <h1 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Bem-vindo</h1>
         <p>Selecione seu perfil de acesso para continuar no MoveCorp.</p>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
         {/* Funcionario */}
-        <button 
-          className="card" 
+        <button
+          className="card"
           onClick={() => navigate('/employee')}
           style={{ display: 'flex', alignItems: 'center', gap: '1rem', cursor: 'pointer', textAlign: 'left', border: 'none', width: '100%', transition: 'var(--transition-fast)' }}
         >
@@ -29,8 +29,8 @@ export default function Login() {
         </button>
 
         {/* Motorista */}
-        <button 
-          className="card" 
+        <button
+          className="card"
           onClick={() => navigate('/driver')}
           style={{ display: 'flex', alignItems: 'center', gap: '1rem', cursor: 'pointer', textAlign: 'left', border: 'none', width: '100%', transition: 'var(--transition-fast)' }}
         >
@@ -44,8 +44,8 @@ export default function Login() {
         </button>
 
         {/* Empresa / Admin */}
-        <button 
-          className="card" 
+        <button
+          className="card"
           onClick={() => navigate('/company')}
           style={{ display: 'flex', alignItems: 'center', gap: '1rem', cursor: 'pointer', textAlign: 'left', border: 'none', width: '100%', transition: 'var(--transition-fast)' }}
         >

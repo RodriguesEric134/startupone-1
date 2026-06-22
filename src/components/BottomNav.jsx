@@ -9,15 +9,16 @@ export default function BottomNav({ role }) {
     if (role === 'employee') {
       return [
         { label: 'Início', path: '/employee', icon: '🏠' },
-        { label: 'Rotas', path: '/employee/routes', icon: '🗺️' },
+        { label: 'Mapa', path: '/employee/track', icon: '🗺️' },
         { label: 'Créditos', path: '/employee/credits', icon: '💳' },
         { label: 'Perfil', path: '/employee/profile', icon: '👤' }
       ];
     } else if (role === 'driver') {
       return [
-        { label: 'Rota do Dia', path: '/driver', icon: '🚌' },
+        { label: 'Jornada', path: '/driver', icon: '🚌' },
         { label: 'Passageiros', path: '/driver/passengers', icon: '👥' },
-        { label: 'Histórico', path: '/driver/history', icon: '📋' }
+        { label: 'Histórico', path: '/driver/history', icon: '📋' },
+        { label: 'Perfil', path: '/driver/profile', icon: '👤' }
       ];
     }
     return [];
